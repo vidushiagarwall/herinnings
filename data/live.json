@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-12-08T03:42:09.961Z",
+  "updatedAt": "2026-12-08T20:43:05.208Z",
   "matches": [
+    {
+      "name": "Tbc vs Tbc, Final, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 20, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-20",
+      "dateTimeGMT": "2026-12-20T09:00:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Tbc vs Tbc, Semi Final 2 (A1 v B2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 18, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T09:00:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Tbc vs Tbc, Semi Final 1 (B1 v A2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 18, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T04:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Sri Lanka Women U19 vs Nepal Women U19, 12th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 16, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T09:00:00",
+      "teams": [
+        "Sri Lanka Women U19",
+        "Nepal Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Bangladesh Women U19 vs United Arab Emirates Women U19, 11th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 16, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-16",
+      "dateTimeGMT": "2026-12-16T04:30:00",
+      "teams": [
+        "Bangladesh Women U19",
+        "United Arab Emirates Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Pakistan Women U19 vs Indonesia Women U19, 10th Match, Group A, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 15, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-15",
+      "dateTimeGMT": "2026-12-15T09:00:00",
+      "teams": [
+        "Pakistan Women U19",
+        "Indonesia Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "India Women U19 vs Thailand Women U19, 9th Match, Group A, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 15, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-15",
+      "dateTimeGMT": "2026-12-15T04:30:00",
+      "teams": [
+        "India Women U19",
+        "Thailand Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Bangladesh Women U19 vs Nepal Women U19, 8th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 14, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T09:00:00",
+      "teams": [
+        "Bangladesh Women U19",
+        "Nepal Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Sri Lanka Women U19 vs United Arab Emirates Women U19, 7th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 14, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T04:30:00",
+      "teams": [
+        "Sri Lanka Women U19",
+        "United Arab Emirates Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "India Women U19 vs Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 13, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-13",
+      "dateTimeGMT": "2026-12-13T09:00:00",
+      "teams": [
+        "India Women U19",
+        "Pakistan Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Indonesia Women U19 vs Thailand Women U19, 5th Match, Group A, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 13, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-13",
+      "dateTimeGMT": "2026-12-13T04:30:00",
+      "teams": [
+        "Indonesia Women U19",
+        "Thailand Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "Bangladesh Women U19 vs Sri Lanka Women U19, 4th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 12, 09:00 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-12",
+      "dateTimeGMT": "2026-12-12T09:00:00",
+      "teams": [
+        "Bangladesh Women U19",
+        "Sri Lanka Women U19"
+      ],
+      "matchEnded": false
+    },
+    {
+      "name": "United Arab Emirates Women U19 vs Nepal Women U19, 3rd Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 12, 04:30 GMT",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-12",
+      "dateTimeGMT": "2026-12-12T04:30:00",
+      "teams": [
+        "United Arab Emirates Women U19",
+        "Nepal Women U19"
+      ],
+      "matchEnded": false
+    },
     {
       "name": "India Women U19 vs Indonesia Women U19, 2nd Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
@@ -294,19 +463,6 @@
       "teams": [
         "Australia Women",
         "New Zealand Women"
-      ],
-      "matchEnded": false
-    },
-    {
-      "name": "West Indies Women vs Pakistan Women, 1st T20I, Pakistan Women tour of West Indies, 2026",
-      "matchType": "t20",
-      "status": "Match starts at Dec 08, 22:30 GMT",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "date": "2026-12-08",
-      "dateTimeGMT": "2026-12-08T22:30:00",
-      "teams": [
-        "West Indies Women",
-        "Pakistan Women"
       ],
       "matchEnded": false
     }
