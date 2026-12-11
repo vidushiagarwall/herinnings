@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:57:34.065Z",
+  "updatedAt": "2026-12-11T07:13:19.199Z",
   "matches": [
     {
       "name": "Tbc vs Tbc, Final, ACC Womens U19 Asia Cup 2026",
@@ -173,7 +173,7 @@
     {
       "name": "India Women U19 vs Indonesia Women U19, 2nd Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match not started",
+      "status": "Match starts at Dec 11, 09:00 GMT",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-11",
       "dateTimeGMT": "2026-12-11T09:00:00",
@@ -186,7 +186,7 @@
     {
       "name": "Pakistan Women U19 vs Thailand Women U19, 1st Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match not started",
+      "status": "Thailand Women U19 need 136 runs",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-11",
       "dateTimeGMT": "2026-12-11T04:30:00",
@@ -248,7 +248,7 @@
     {
       "name": "West Indies Women vs Pakistan Women, 2nd T20I, Pakistan Women tour of West Indies, 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 10, 22:30 GMT",
+      "status": "Pakistan Women won by 3 runs",
       "venue": "Windsor Park, Roseau, Dominica",
       "date": "2026-12-10",
       "dateTimeGMT": "2026-12-10T22:30:00",
@@ -256,7 +256,7 @@
         "West Indies Women",
         "Pakistan Women"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Tbc vs Tbc, Final, ICC Women’s Champions Trophy 2027",
