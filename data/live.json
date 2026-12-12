@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:13:19.199Z",
+  "updatedAt": "2026-12-12T01:45:37.657Z",
   "matches": [
     {
       "name": "Tbc vs Tbc, Final, ACC Womens U19 Asia Cup 2026",
@@ -173,7 +173,7 @@
     {
       "name": "India Women U19 vs Indonesia Women U19, 2nd Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 11, 09:00 GMT",
+      "status": "India Women U19 won by 9 wkts",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-11",
       "dateTimeGMT": "2026-12-11T09:00:00",
@@ -181,12 +181,12 @@
         "India Women U19",
         "Indonesia Women U19"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Pakistan Women U19 vs Thailand Women U19, 1st Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Thailand Women U19 need 136 runs",
+      "status": "Pakistan Women U19 won by 86 runs",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-11",
       "dateTimeGMT": "2026-12-11T04:30:00",
@@ -194,7 +194,7 @@
         "Pakistan Women U19",
         "Thailand Women U19"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "West Indies Women vs Pakistan Women, 3rd ODI, Pakistan Women tour of West Indies, 2026",
