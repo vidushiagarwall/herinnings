@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:45:37.657Z",
+  "updatedAt": "2026-12-12T17:09:48.470Z",
   "matches": [
     {
       "name": "Tbc vs Tbc, Final, ACC Womens U19 Asia Cup 2026",
@@ -134,7 +134,7 @@
     {
       "name": "Indonesia Women U19 vs Thailand Women U19, 5th Match, Group A, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 13, 04:30 GMT",
+      "status": "Match starts at Dec 13, 05:00 GMT",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-13",
       "dateTimeGMT": "2026-12-13T04:30:00",
@@ -147,7 +147,7 @@
     {
       "name": "Bangladesh Women U19 vs Sri Lanka Women U19, 4th Match, Group B, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 12, 09:00 GMT",
+      "status": "Sri Lanka Women U19 won by 3 wkts",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-12",
       "dateTimeGMT": "2026-12-12T09:00:00",
@@ -155,12 +155,12 @@
         "Bangladesh Women U19",
         "Sri Lanka Women U19"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "United Arab Emirates Women U19 vs Nepal Women U19, 3rd Match, Group B, ACC Womens U19 Asia Cup 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 12, 04:30 GMT",
+      "status": "United Arab Emirates Women U19 won by 4 wkts",
       "venue": "ICC Academy Ground No 2, Dubai",
       "date": "2026-12-12",
       "dateTimeGMT": "2026-12-12T04:30:00",
@@ -168,7 +168,7 @@
         "United Arab Emirates Women U19",
         "Nepal Women U19"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "India Women U19 vs Indonesia Women U19, 2nd Match, Group A, ACC Womens U19 Asia Cup 2026",
