@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T08:37:37.769Z",
+  "updatedAt": "2026-12-18T19:09:23.990Z",
   "matches": [
     {
       "name": "Sri Lanka Women vs Australia Women, 2nd ODI, Australia Women tour of Sri Lanka, 2026",
       "matchType": "odi",
-      "status": "Rain stops play - Sri Lanka Women opt to bowl",
+      "status": "No result due to rain",
       "venue": "Rangiri Dambulla International Stadium, Dambulla",
       "date": "2026-12-18",
       "dateTimeGMT": "2026-12-18T04:30:00",
@@ -12,7 +12,7 @@
         "Sri Lanka Women",
         "Australia Women"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Sri Lanka Women vs Australia Women, 1st ODI, Australia Women tour of Sri Lanka, 2026",
