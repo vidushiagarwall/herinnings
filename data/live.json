@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T23:53:46.147Z",
+  "updatedAt": "2026-12-29T09:52:16.516Z",
   "matches": [
     {
       "name": "Indonesia Women vs Philippines Women, 2nd T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 29, 06:00 GMT",
+      "status": "Indonesia Women won by 90 runs",
       "venue": "Udayana Cricket Ground, Bali",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T06:00:00",
@@ -12,12 +12,12 @@
         "Indonesia Women",
         "Philippines Women"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Indonesia Women vs Philippines Women, 1st T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 29, 01:30 GMT",
+      "status": "Indonesia Women won by 10 wkts",
       "venue": "Udayana Cricket Ground, Bali",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T01:30:00",
@@ -25,7 +25,7 @@
         "Indonesia Women",
         "Philippines Women"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Sri Lanka Women vs Australia Women, 2nd ODI, Australia Women tour of Sri Lanka, 2026",
