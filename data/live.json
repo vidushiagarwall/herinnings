@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:42:26.035Z",
+  "updatedAt": "2026-12-30T23:32:14.566Z",
   "matches": [
     {
       "name": "Indonesia Women vs Philippines Women, 5th T20I, Philippines Women tour of Indonesia, 2026",
@@ -17,7 +17,7 @@
     {
       "name": "Indonesia Women vs Philippines Women, 4th T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
-      "status": "Philippines Women opt to bowl",
+      "status": "Indonesia Women won by 38 runs (DLS method)",
       "venue": "Udayana Cricket Ground, Bali",
       "date": "2026-12-30",
       "dateTimeGMT": "2026-12-30T00:00:00",
@@ -25,7 +25,7 @@
         "Indonesia Women",
         "Philippines Women"
       ],
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "name": "Indonesia Women vs Philippines Women, 3rd T20I, Philippines Women tour of Indonesia, 2026",
